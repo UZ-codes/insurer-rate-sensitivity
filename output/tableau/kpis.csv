@@ -1,0 +1,9 @@
+Ticker,Company,Sector,As of,Latest close,YTD return (%),1-year return (%),Volatility (%)
+GWO.TO,Great-West Lifeco,Life,2026-12-18,91.82,40.8,41.9,19.1
+IAG.TO,iA Financial,Life,2026-12-18,210.29,21.1,22.9,25.4
+MFC.TO,Manulife,Life,2026-12-18,57.43,18.7,19.2,24.8
+SLF.TO,Sun Life,Life,2026-12-18,97.14,18.2,19.0,21.4
+^GSPTSE,S&P/TSX Composite,Market,2026-12-18,34779.3,8.7,9.5,14.2
+DFY.TO,Definity Financial,P&C,2026-12-18,72.7,-3.2,-2.0,22.5
+FFH.TO,Fairfax Financial,P&C,2026-12-18,2902.14,13.2,15.1,23.8
+IFC.TO,Intact Financial,P&C,2026-12-18,283.72,2.2,2.2,17.4
